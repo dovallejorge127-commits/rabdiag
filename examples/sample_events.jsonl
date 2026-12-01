@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-01T10:00:00Z", "level": "info", "type": "boot", "message": "Service started"}
+{"timestamp": "2026-12-01T10:05:12Z", "level": "warning", "type": "disk", "message": "Disk usage above 85%"}
+{"timestamp": "2026-12-01T10:07:45Z", "level": "error", "type": "network", "message": "Connection timed out"}
+{"timestamp": "2026-12-01T10:08:30Z", "level": "info", "type": "network", "message": "Connection restored"}
